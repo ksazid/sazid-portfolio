@@ -1,0 +1,14 @@
+{
+  "name": "sazid-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sazid Khan personal portfolio",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "npx wrangler@latest pages dev dist",
+    "cf:whoami": "npx wrangler@latest whoami",
+    "cf:projects": "npx wrangler@latest pages project list --json",
+    "cf:deploy": "npm run build && npx wrangler@latest pages deploy dist --project-name=sazid-portfolio",
+    "cf:deploy:preview": "npm run build && npx wrangler@latest pages deploy dist --project-name=sazid-portfolio --branch=preview"
+  }
+}
